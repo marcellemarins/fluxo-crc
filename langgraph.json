@@ -1,0 +1,7 @@
+{
+  "node_version": "20",
+  "graphs": {
+    "CompetenciaGraph": "./src/competenciaGraph.ts:CompetenciaGraph"
+  },
+  "env": ".env"
+}
